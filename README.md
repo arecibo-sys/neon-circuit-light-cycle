@@ -4,7 +4,9 @@ a responsive retro-futurist light-cycle arena for desktop, ipad, and iphone.
 
 ## play
 
-[open the game](./index.html)
+[play neon circuit live](https://arecibo-sys.github.io/neon-circuit-light-cycle/)
+
+[browse the source](./index.html)
 
 use arrow keys or wasd to steer. press `x` or use the pulse button to attack hunter ships. `p` pauses, `r` restarts, `m` toggles sound, and `f` toggles fullscreen.
 
